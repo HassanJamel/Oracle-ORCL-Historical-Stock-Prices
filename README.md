@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://www.kaggle.com/code/hassanjameelahmed/oracle-orcl-historical-stock-prices-2000-2026/edit" target="_blank">
+  <a href="https://www.kaggle.com/code/hassanjameelahmed/oracle-orcl-historical-stock-prices-2000-2026" target="_blank">
     <img src="2021.png" alt="Hassan Jameel" alt="Hassan" width="500">
   </a>
 </p>
